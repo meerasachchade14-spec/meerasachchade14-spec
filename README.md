@@ -121,6 +121,7 @@ A web-based marketplace connecting farmers and buyers through digital agricultur
 ---
 
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
@@ -134,13 +135,14 @@ A web-based marketplace connecting farmers and buyers through digital agricultur
 </td>
 <td width="50%" align="center" valign="top">
 
-<img src="https://github-stats-extended.vercel.app/api?username=meerasachchade14-spec&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" width="100%" alt="GitHub Statistics" />
+<img src="https://github-readme-stats.vercel.app/api?username=meerasachchade14-spec&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" width="100%" alt="GitHub Statistics" />
 
 </td>
 </tr>
 </table>
 
 </div>
+
 
 ---
 
