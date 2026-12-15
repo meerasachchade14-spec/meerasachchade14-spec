@@ -120,17 +120,22 @@ A web-based marketplace connecting farmers and buyers through digital agricultur
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
 <table>
 <tr>
-<td width="50%" align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=meerasachchade14-spec&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&card_width=400" width="100%" alt="GitHub Statistics" />
+<td width="50%" align="center" valign="top">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=meerasachchade14-spec&theme=github_dark" width="100%" alt="GitHub Stats" />
+
 </td>
-<td width="50%" align="center">
-<img src="https://streak-stats.demolab.com?user=meerasachchade14-spec&theme=tokyonight&hide_border=true&card_width=400" width="100%" alt="GitHub Contribution Streak" />
+<td width="50%" align="center" valign="top">
+
+<img src="https://streak-stats.demolab.com?user=meerasachchade14-spec&theme=tokyonight&hide_border=true" width="100%" alt="GitHub Streak" />
+
 </td>
 </tr>
 </table>
