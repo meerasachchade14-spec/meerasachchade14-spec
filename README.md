@@ -123,10 +123,19 @@ A web-based marketplace connecting farmers and buyers through digital agricultur
 
 ## 📊 GitHub Statistics
 
+
+<h2 align="center">🔥 Streak & Most Used Languages</h2>
+
 <p align="center">
   <img
     src="https://streak-stats.demolab.com?user=meerasachchade14-spec&theme=tokyonight&hide_border=true&hide_total_contributions=true&card_width=350"
+    width="49%"
     alt="GitHub Streak"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=meerasachchade14-spec&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&card_width=350"
+    width="49%"
+    alt="Most Used Languages"
   />
 </p>
 
