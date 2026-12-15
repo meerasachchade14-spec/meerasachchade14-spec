@@ -121,27 +121,17 @@ A web-based marketplace connecting farmers and buyers through digital agricultur
 ---
 
 
-
 ## 📊 GitHub Statistics
 
-<div align="center">
-
-<table>
-<tr>
-<td width="50%" align="center" valign="top">
-
-<img src="https://streak-stats.demolab.com?user=meerasachchade14-spec&theme=tokyonight&hide_border=true" width="100%" alt="GitHub Contribution Streak" />
-
-</td>
-<td width="50%" align="center" valign="top">
-
-<img src="https://github-readme-stats.vercel.app/api?username=meerasachchade14-spec&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" width="100%" alt="GitHub Statistics" />
-
-</td>
-</tr>
-</table>
-
-</div>
+<p align="center">
+  <a href="https://gitshine.com/stats/meerasachchade14-spec">
+    <img
+      src="https://gitshine.com/card/meerasachchade14-spec?theme=tokyonight"
+      width="100%"
+      alt="Meera's GitHub Statistics"
+    />
+  </a>
+</p>
 
 
 ---
