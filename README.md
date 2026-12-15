@@ -1,9 +1,8 @@
-
-<div align="center">
+ <div align="center">
 
 # Hi, I'm Meera Sachchade 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=Interested+in+Python+Development+%F0%9F%90%8D;Interested+in+Artificial+Intelligence+%26+ML+%F0%9F%A4%96;Interested+in+Full-Stack+Development+%F0%9F%8C%90;Exploring+Computer+Networks+%F0%9F%8C%90;Always+Learning+%26+Building+%F0%9F%9A%80" alt="Animated Introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=Interested+in+Python+Development+%F0%9F%90%8D;Interested+in+AI+%26+Machine+Learning+%F0%9F%A4%96;Interested+in+Full-Stack+Development+%F0%9F%8C%90;Exploring+Computer+Networks+%F0%9F%92%BB;Always+Learning+and+Building+%F0%9F%9A%80" alt="Animated Introduction" />
 
 **Computer Engineering Student | Technology Enthusiast**
 
@@ -17,19 +16,25 @@
 
 I'm a **Computer Engineering student at LDRP-ITR, KSV University**, interested in exploring different areas of technology and building practical applications.
 
-- 🎓 Pursuing B.E. in Computer Engineering (2023–2027).
-- 🐍 Interested in Python Development and Backend Development.
+- 🐍 Interested in Python Development and Backend Technologies.
 - 🤖 Exploring Artificial Intelligence and Machine Learning.
 - 🌐 Interested in Full-Stack Web Development.
-- 🌐 Curious about Computer Networks and Networking Technologies.
+- 🧠 Curious about Computer Networks and Networking Technologies.
 - 🚀 Enjoy learning new technologies and experimenting through projects.
+
+## 🎓 Education
+
+**B.E. Computer Engineering** — LDRP-ITR, KSV University  
+`2023 – 2027` | Gandhinagar, Gujarat
+
+**St. Xavier's High School, Gandhinagar** — School Education  
+`Completed 2023`
 
 ---
 
 ## 🛠️ Skills & Technologies
 
 ### 💻 Programming Languages
-
 <p>
 <img src="https://skillicons.dev/icons?i=python,c,cpp,javascript,typescript" />
 </p>
@@ -37,23 +42,20 @@ I'm a **Computer Engineering student at LDRP-ITR, KSV University**, interested i
 `Python` · `C` · `C++` · `JavaScript` · `TypeScript`
 
 ### 🌐 Frontend Development
-
 <p>
 <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite" />
 </p>
 
-`HTML5` · `CSS3` · `JavaScript` · `TypeScript` · `React.js` · `Tailwind CSS` · `Vite`
+`HTML5` · `CSS3` · `React.js` · `Tailwind CSS` · `Vite`
 
 ### ⚙️ Backend Development
-
 <p>
-<img src="https://skillicons.dev/icons?i=python,django,fastapi" />
+<img src="https://skillicons.dev/icons?i=django,fastapi" />
 </p>
 
 `Python` · `Django` · `FastAPI` · `REST APIs`
 
 ### 🗄️ Databases
-
 <p>
 <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
 </p>
@@ -64,25 +66,19 @@ I'm a **Computer Engineering student at LDRP-ITR, KSV University**, interested i
 
 `Artificial Intelligence` · `Machine Learning` · `Natural Language Processing`
 
-- **Scikit-learn** – Machine Learning
-- **spaCy** – NLP and Text Processing
-- **Sentence Transformers** – Semantic Similarity
+- **Scikit-learn** — Machine Learning
+- **spaCy** — NLP and Text Processing
+- **Sentence Transformers** — Semantic Similarity
 
 `TF-IDF` · `Text Classification` · `Feature Extraction`
 
-### 🔧 Development Tools & Platforms
+### 🔧 Tools & Platforms
 
-<p align="left">
+<p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,jupyter" />
 </p>
 
-| Category | Tools |
-|---|---|
-| Code Editors & AI Assistants | VS Code · Antigravity · Claude |
-| API Development | Postman · REST Client |
-| Database Tools | MongoDB Compass |
-| Version Control | Git · GitHub |
-| Development Environment | Jupyter Notebook · npm |
+`VS Code` · `Antigravity` · `Claude` · `Postman` · `MongoDB Compass` · `Jupyter Notebook` · `Git` · `GitHub` · `SMTP`
 
 ---
 
@@ -92,13 +88,11 @@ I'm a **Computer Engineering student at LDRP-ITR, KSV University**, interested i
 
 **AI-Powered Resume Builder & Career Platform**
 
-An AI-based platform for resume building, resume analysis, skill gap identification and personalized career roadmaps.
+An intelligent platform for resume building, resume analysis, skill gap identification and personalized career roadmaps.
 
-**Key Features:** Resume Analysis · Skill Extraction · Job Matching · Skill Gap Analysis · Learning Roadmaps
+**Features:** Resume Analysis · Skill Extraction · Job Matching · Skill Gap Analysis · Learning Roadmaps
 
-**Tech Stack:**
-
-`React` `Vite` `Tailwind CSS` `Python` `Django REST Framework` `MongoDB` `spaCy` `Scikit-learn` `Sentence Transformers`
+**Tech Stack:** `React` `Vite` `Tailwind CSS` `Python` `Django REST Framework` `MongoDB` `spaCy` `Scikit-learn` `Sentence Transformers`
 
 ---
 
@@ -106,13 +100,11 @@ An AI-based platform for resume building, resume analysis, skill gap identificat
 
 **AI-Based Cyberbullying Detection System**
 
-An ongoing project focused on detecting toxic and cyberbullying-related content using NLP and Machine Learning.
+An ongoing project focused on identifying toxic and cyberbullying-related content using NLP and Machine Learning.
 
-**Key Features:** Toxic Text Detection · Text Classification · NLP Processing · Detection History
+**Features:** Toxic Text Detection · Text Classification · NLP Processing · Detection History
 
-**Tech Stack:**
-
-`React` `TypeScript` `Tailwind CSS` `Python` `NLP` `Scikit-learn` `spaCy`
+**Tech Stack:** `React` `TypeScript` `Vite` `Tailwind CSS` `Python` `NLP` `Scikit-learn` `spaCy`
 
 ---
 
@@ -122,11 +114,9 @@ An ongoing project focused on detecting toxic and cyberbullying-related content 
 
 A web-based marketplace connecting farmers and buyers through digital agricultural product listings.
 
-**Key Features:** Farmer & Buyer Modules · Product Listings · Role-Based Access · Admin Management
+**Features:** Farmer & Buyer Modules · Product Listings · Role-Based Access · Admin Management
 
-**Tech Stack:**
-
-`HTML` `CSS` `JavaScript` `React` `Python` `Django` `MongoDB`
+**Tech Stack:** `HTML` `CSS` `JavaScript` `React` `Python` `Django` `MongoDB`
 
 ---
 
@@ -134,36 +124,24 @@ A web-based marketplace connecting farmers and buyers through digital agricultur
 
 <div align="center">
 
-<a href="https://github.com/meerasachchade14-spec">
-<img height="180" src="https://streak-stats.demolab.com?user=meerasachchade14-spec&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
-</a>
-<a href="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=meerasachchade14-spec&theme=github_dark">
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=meerasachchade14-spec&theme=github_dark" alt="GitHub Profile Summary" />
-</a>
+<table>
+<tr>
+<td width="50%" align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=meerasachchade14-spec&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&card_width=400" width="100%" alt="GitHub Statistics" />
+</td>
+<td width="50%" align="center">
+<img src="https://streak-stats.demolab.com?user=meerasachchade14-spec&theme=tokyonight&hide_border=true&card_width=400" width="100%" alt="GitHub Contribution Streak" />
+</td>
+</tr>
+</table>
 
 </div>
 
 ---
 
-## 🎓 Education
-
-### LDRP Institute of Technology and Research
-
-**KSV University**
-
-B.E. Computer Engineering | `2023 – 2027`
-
-Gandhinagar, Gujarat, India
-
-### St. Xavier's High School, Gandhinagar
-
-School Education | Completed 2023
-
----
-
 ## 🤝 Connect With Me
 
-I'm always open to connecting with fellow developers, learning from others and collaborating on interesting technology projects.
+I'm always open to connecting with fellow developers, exploring new technologies and collaborating on interesting projects.
 
 <div align="center">
 
@@ -181,6 +159,6 @@ I'm always open to connecting with fellow developers, learning from others and c
 
 ✨ **Thanks for visiting my profile!**
 
-*Learning • Exploring • Building • Growing 🚀*
+*Learning · Exploring · Building · Growing 🚀*
 
 </div>
