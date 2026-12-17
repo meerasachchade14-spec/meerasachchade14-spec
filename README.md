@@ -90,7 +90,7 @@ I'm a **Computer Engineering student at LDRP-ITR, KSV University**, interested i
 
 ### 🤖 [Skillora AI](https://github.com/meerasachchade14-spec/Skillora-AI)
 
-**AI-Powered Resume Builder & Career Platform**
+**AI-Powered Resume Builder-Analyzer & Career Platform**
 
 An intelligent platform for resume building, resume analysis, skill gap identification and personalized career roadmaps.
 
