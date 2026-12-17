@@ -104,7 +104,7 @@ An intelligent platform for resume building, resume analysis, skill gap identifi
 
 **AI-Based Cyberbullying Detection System**
 
-An ongoing project focused on identifying toxic and cyberbullying-related content using NLP and Machine Learning.
+An AI-powered platform designed to identify toxic and cyberbullying-related content using NLP and Machine Learning.
 
 **Features:** Toxic Text Detection · Text Classification · NLP Processing · Detection History
 
