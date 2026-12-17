@@ -35,6 +35,7 @@ I'm a **Computer Engineering student at LDRP-ITR, KSV University**, interested i
 ## 🛠️ Skills & Technologies
 
 ### 💻 Programming Languages
+
 <p>
 <img src="https://skillicons.dev/icons?i=python,c,cpp,javascript,typescript" />
 </p>
@@ -42,6 +43,7 @@ I'm a **Computer Engineering student at LDRP-ITR, KSV University**, interested i
 `Python` · `C` · `C++` · `JavaScript` · `TypeScript`
 
 ### 🌐 Frontend Development
+
 <p>
 <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite" />
 </p>
@@ -49,6 +51,7 @@ I'm a **Computer Engineering student at LDRP-ITR, KSV University**, interested i
 `HTML5` · `CSS3` · `React.js` · `Tailwind CSS` · `Vite`
 
 ### ⚙️ Backend Development
+
 <p>
 <img src="https://skillicons.dev/icons?i=django,fastapi" />
 </p>
@@ -56,6 +59,7 @@ I'm a **Computer Engineering student at LDRP-ITR, KSV University**, interested i
 `Python` · `Django` · `FastAPI` · `REST APIs`
 
 ### 🗄️ Databases
+
 <p>
 <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
 </p>
@@ -75,7 +79,11 @@ I'm a **Computer Engineering student at LDRP-ITR, KSV University**, interested i
 ### 🔧 Tools & Platforms
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,jupyter" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,jupyter,claude" />
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/Antigravity-AI%20IDE-4285F4?style=for-the-badge&logo=google&logoColor=white" />
 </p>
 
 `VS Code` · `Antigravity` · `Claude` · `Postman` · `MongoDB Compass` · `Jupyter Notebook` · `Git` · `GitHub` · `SMTP`
@@ -120,9 +128,7 @@ A web-based marketplace connecting farmers and buyers through digital agricultur
 
 ---
 
-
 ## 📊 GitHub Statistics
-
 
 <h2 align="center">🔥 Streak & Most Used Languages</h2>
 
@@ -138,7 +144,6 @@ A web-based marketplace connecting farmers and buyers through digital agricultur
     alt="Most Used Languages"
   />
 </p>
-
 
 ---
 
