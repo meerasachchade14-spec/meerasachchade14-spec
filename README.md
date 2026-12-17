@@ -79,11 +79,7 @@ I'm a **Computer Engineering student at LDRP-ITR, KSV University**, interested i
 ### 🔧 Tools & Platforms
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,jupyter,claude" />
-</p>
-
-<p>
-<img src="https://img.shields.io/badge/Antigravity-AI%20IDE-4285F4?style=for-the-badge&logo=google&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,jupyter" />
 </p>
 
 `VS Code` · `Antigravity` · `Claude` · `Postman` · `MongoDB Compass` · `Jupyter Notebook` · `Git` · `GitHub` · `SMTP`
