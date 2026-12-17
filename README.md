@@ -94,7 +94,7 @@ I'm a **Computer Engineering student at LDRP-ITR, KSV University**, interested i
 
 An intelligent platform for resume building, resume analysis, skill gap identification and personalized career roadmaps.
 
-**Features:** Resume Analysis · Skill Extraction · Job Matching · Skill Gap Analysis · Learning Roadmaps
+**Features:** ATS Score based Resume AI analysis · Skill Extraction · Job Matching · Skill Gap Analysis · Learning Roadmaps
 
 **Tech Stack:** `React` `Vite` `Tailwind CSS` `Python` `Django REST Framework` `MongoDB` `spaCy` `Scikit-learn` `Sentence Transformers`
 
@@ -106,7 +106,7 @@ An intelligent platform for resume building, resume analysis, skill gap identifi
 
 An AI-powered platform designed to identify toxic and cyberbullying-related content using NLP and Machine Learning.
 
-**Features:** Toxic Text Detection · Text Classification · NLP Processing · Detection History
+**Features:** Toxic Text Detection · Text Classification · NLP Processing · Detection History · OCR Detection
 
 **Tech Stack:** `React` `TypeScript` `Vite` `Tailwind CSS` `Python` `NLP` `Scikit-learn` `spaCy`
 
